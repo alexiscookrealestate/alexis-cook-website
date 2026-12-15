@@ -136,7 +136,7 @@
 <footer>
   <div class="wrap">
     <div class="news">
-      <div><h3>The Coffee Break newsletter</h3><p>One email a month: Hudson Valley market updates, a home to guess the price of, and my coffee shop of the month.</p></div>
+      <div><h3>The Local Report</h3><p>One short email a month: the local market in one number, a homeowner tip, my coffee of the month and things to do around the Hudson Valley.</p></div>
       <form class="news-form" novalidate>
         <label class="sr" for="news-email">Email address</label>
         <input type="email" id="news-email" name="email" placeholder="Your email address" autocomplete="email" required>
@@ -243,7 +243,7 @@ var NEWSLETTER_FORM={action:"https://docs.google.com/forms/d/e/1FAIpQLSd9pEn5VO9
 f.addEventListener('submit',function(e){e.preventDefault();var v=f.email.value.trim();
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){m.textContent='Please enter a valid email address.';return}
 var fd=new FormData();if(NEWSLETTER_FORM.emailField)fd.append(NEWSLETTER_FORM.emailField,v);
-(NEWSLETTER_FORM.action?fetch(NEWSLETTER_FORM.action,{method:'POST',mode:'no-cors',body:fd}):Promise.resolve()).then(function(){f.reset();m.textContent="You're on the list. Your first issue arrives next month."},function(){m.textContent="That didn't go through. Please try again."});});})();
+(NEWSLETTER_FORM.action?fetch(NEWSLETTER_FORM.action,{method:'POST',mode:'no-cors',body:fd}):Promise.resolve()).then(function(){f.reset();m.textContent="You're on the list! The next Local Report will land in your inbox soon."},function(){m.textContent="That didn't go through. Please try again."});});})();
 </script>
 <script>
 /* ===== Google Form connection =====
